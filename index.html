@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="spa_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Rossy Masaje Services</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Rossy Masaje</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#location" class="nav-link">Location</a></li>
+            <li><a href="#contact" class="nav-link btn-book">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text reveal">
+            <span class="hero-tagline">Welcome to Rossy Masaje</span>
+            <h1 class="hero-title">Where Peace Meets Beauty</h1>
+            <p class="hero-description">Escape the noise of everyday life. Our expert therapists will guide you through a journey of relaxation, rejuvenation, and pure bliss.</p>
+            <a href="#services" class="hero-btn">Explore Services</a>
+        </div>
+        <div class="hero-slider reveal reveal-delay-2">
+            <div class="slider-wrapper" id="sliderWrapper">
+                <div class="slider-card"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=400&h=600&q=80" alt="Massage"></div>
+                <div class="slider-card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&h=600&q=80" alt="Facial"></div>
+                <div class="slider-card active"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=400&h=600&q=80" alt="Spa"></div>
+                <div class="slider-card"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=400&h=600&q=80" alt="Relax"></div>
+                <div class="slider-card"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=400&h=600&q=80" alt="Wellness"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-video-carousel reveal">
+            <div class="main-video">
+                <video id="mainVideo" autoplay muted loop playsinline>
+                    <source src="spa_massage.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-thumbnails">
+                <div class="video-thumb active" data-video="spa_massage.mp4"><video muted loop playsinline><source src="spa_massage.mp4" type="video/mp4"></video></div>
+                <div class="video-thumb" data-video="spa_massage1.mp4"><video muted loop playsinline><source src="spa_massage1.mp4" type="video/mp4"></video></div>
+                <div class="video-thumb" data-video="spa_massage2.mp4"><video muted loop playsinline><source src="spa_massage2.mp4" type="video/mp4"></video></div>
+                <div class="video-thumb" data-video="spa_massage3.mp4"><video muted loop playsinline><source src="spa_massage3.mp4" type="video/mp4"></video></div>
+            </div>
+        </div>
+        <div class="about-text reveal reveal-delay-2">
+            <span class="section-tagline">Our Story</span>
+            <h2 class="about-title">Freshly Opened, Just For You</h2>
+            <p class="about-description">We are absolutely thrilled to open our doors and introduce a brand new sanctuary dedicated to your peace and well-being. As a newly established massage service, we bring fresh energy, expert techniques, and a passionate team ready to serve you.</p>
+            <div class="about-stat">
+                <div class="stat"><span class="stat-number">100%</span><span class="stat-label">New Facility</span></div>
+                <div class="stat"><span class="stat-number">10+</span><span class="stat-label">Expert Therapists</span></div>
+                <div class="stat"><span class="stat-number">01</span><span class="stat-label">Grand Opening</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="section-header reveal">
+            <span class="section-tagline">What We Offer</span>
+            <h2 class="section-title">Our Signature Services</h2>
+            <p class="section-subtitle">Choose your perfect path to relaxation</p>
+        </div>
+        <div class="services-container">
+            <div class="service-display show reveal" id="serviceDisplay">
+                <div class="service-main-image"><img id="mainImage" src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&h=600&fit=crop" alt="Service"></div>
+                <div class="service-thumbnails">
+                    <div class="service-thumb active"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=400&h=300&fit=crop" alt="Thumb"></div>
+                    <div class="service-thumb"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=300&fit=crop" alt="Thumb"></div>
+                    <div class="service-thumb"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=400&h=300&fit=crop" alt="Thumb"></div>
+                </div>
+                <div class="service-content">
+                    <div class="service-header">
+                        <h3 class="service-name" id="serviceName">Signature Massage with Stretching</h3>
+                        <div class="service-price" id="servicePrice">$89</div>
+                    </div>
+                    <div class="service-duration" id="serviceDuration">90 minutes</div>
+                    <p class="service-description" id="serviceDescription">Our signature massage combines Swedish techniques with deep tissue work and gentle stretching.</p>
+                    <div class="service-benefits">
+                        <h4>Benefits Include:</h4>
+                        <ul class="benefits-list" id="benefitsList">
+                            <li>Relieves muscle tension</li><li>Improves flexibility</li><li>Reduces stress & anxiety</li><li>Enhances circulation</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="book-service-btn">Book This Service</a>
+                </div>
+            </div>
+            <div class="service-list reveal reveal-delay-2">
+                <div class="service-item active" onclick="showService(0)"><h3>Signature Massage with Stretching</h3><div class="service-price-preview">$89</div><div class="service-duration-preview">90 mins</div></div>
+                <div class="service-item" onclick="showService(1)"><h3>Hilot Massage</h3><div class="service-price-preview">$75</div><div class="service-duration-preview">75 mins</div></div>
+                <div class="service-item" onclick="showService(2)"><h3>Dry Massage</h3><div class="service-price-preview">$65</div><div class="service-duration-preview">60 mins</div></div>
+                <div class="service-item" onclick="showService(3)"><h3>Oil Massage with Hot Stone</h3><div class="service-price-preview">$110</div><div class="service-duration-preview">90 mins</div></div>
+                <div class="service-item" onclick="showService(4)"><h3>Herbal Massage</h3><div class="service-price-preview">$95</div><div class="service-duration-preview">75 mins</div></div>
+                <div class="service-item" onclick="showService(5)"><h3>Body Scrub with Massage</h3><div class="service-price-preview">$100</div><div class="service-duration-preview">90 mins</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location-section">
+        <div class="section-header reveal">
+            <span class="section-tagline">Visit Us</span>
+            <h2 class="section-title">Find Your Way to Relaxation</h2>
+        </div>
+        <div class="location-container">
+            <div class="location-info reveal">
+                <div class="info-grid">
+                    <div class="info-card reveal-delay-1"><div class="info-icon-wrapper"><span class="info-icon">📍</span></div><h3>Address</h3><p>123 Wellness Blvd<br>Kalimutan, Philippines</p></div>
+                    <div class="info-card reveal-delay-2"><div class="info-icon-wrapper"><span class="info-icon">📞</span></div><h3>Phone</h3><p>+63 912 345 6789<br>Mon-Sat: 9am-8pm</p></div>
+                    <div class="info-card reveal-delay-3"><div class="info-icon-wrapper"><span class="info-icon">✉️</span></div><h3>Email</h3><p>info@rossymasaje.com<br>bookings@rossymasaje.com</p></div>
+                    <div class="info-card reveal-delay-4"><div class="info-icon-wrapper"><span class="info-icon">🕐</span></div><h3>Hours</h3><p>Mon - Sat: 9AM - 8PM<br>Sun: 10AM - 6PM</p></div>
+                </div>
+                <a href="https://maps.google.com" target="_blank" class="directions-btn">🗺️ Get Directions</a>
+            </div>
+            <div class="location-map-wrapper reveal reveal-delay-2">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.123!2d121.123!3d14.123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDA3JzI0LjQiTiAxMjHCsDA3JzI0LjQiRQ!5e0!3m2!1sen!2sph!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="map-badge"><span>📍</span> We're here!</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-header reveal">
+            <span class="section-tagline">Get in Touch</span>
+            <h2 class="section-title">We'd Love to Hear From You</h2>
+            <p class="section-subtitle">Reach out to us directly to book your appointment.</p>
+        </div>
+        <div class="contact-simple-grid">
+            <div class="contact-card reveal reveal-delay-1">
+                <div class="contact-icon">📞</div>
+                <h3>Call Us</h3>
+                <a href="tel:+639123456789" class="contact-link">+63 912 345 6789</a>
+                <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+            </div>
+            <div class="contact-card reveal reveal-delay-2">
+                <div class="contact-icon">✉️</div>
+                <h3>Email Us</h3>
+                <a href="mailto:info@rossymasaje.com" class="contact-link">info@rossymasaje.com</a>
+                <p>We reply within 24 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Rossy Masaje Services. Crafted with warmth and care.</p>
+    </footer>
+
+    <script src="spa_script.js"></script>
+</body>
+</html>
